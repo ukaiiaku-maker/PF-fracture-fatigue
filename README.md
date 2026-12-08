@@ -1,5 +1,7 @@
 # PF-fracture-fatigue: v10 unified sharp-front MPZ
 
+Parameterization records: see the [catalog](PARAMETERIZATION_CATALOG.md), including the completed **DBTT_ANCHOR34_R0030** and **DBTT_SHARP_R0030** positive-floor native comparisons.
+
 This repository is the clean sharp-front successor to the mixed legacy
 `PF-Fatigue_code` archive. The production fracture path is a discrete,
 event-driven sharp interface. A binary broken-material indicator is retained

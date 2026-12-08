@@ -1,0 +1,37 @@
+{
+  "schema": "dbtt_positive_floor_catalog_provenance/1",
+  "catalog_parent_commit": "6a81911e4fa208fdccad83ca7bde40c4d7b975c4",
+  "native_source_commit": "0d7263fc2489fe47b58728d4010ed5a17ca31278",
+  "native_source_commit_location": "local repo_final archive",
+  "native_source_files_sha256": {
+    "arrhenius_fracture/positive_exp_barriers.py": "697540873d3df66770ac403df69ae0bfe74ae2f02fc5f09145d4601258059ba0",
+    "arrhenius_fracture/material_manifest.py": "d347544624b00c2832a747d6e70b64555c0ef33a230b91e532a91e1931e1752d",
+    "arrhenius_fracture/emission_derived_plasticity.py": "5aa64f04c9f20ed358d1ccf9ee8532f73fcaa2d41b929cb668ec335c4f942470",
+    "scripts/run_oneD_v2_terminal_pf_transfer.py": "aa766b8a530827a999c9ca3d05561d99f67c5dff0485986edde2ef1787d2bad7"
+  },
+  "changes": "Parameterization records, equations, completed-validation metadata and catalog links only.",
+  "production_physics_changed": false,
+  "default_selection_changed": false,
+  "existing_named_v2_rows_changed": false,
+  "new_simulations_run": 0,
+  "native_inputs_preserved_byte_for_byte": true,
+  "selection_validation_status_note": "Historical validation_status strings in exact input rows/selections are deliberately preserved. Current completion evidence is recorded separately.",
+  "checks": [
+    {
+      "alias": "DBTT_ANCHOR34_R0030",
+      "byte_identical_native_registry": true,
+      "byte_identical_native_selection": true,
+      "exact_parameter_row": true,
+      "completed_native_cases_verified": 60,
+      "constitutive_grid_samples": 13029
+    },
+    {
+      "alias": "DBTT_SHARP_R0030",
+      "byte_identical_native_registry": true,
+      "byte_identical_native_selection": true,
+      "exact_parameter_row": true,
+      "completed_native_cases_verified": 81,
+      "constitutive_grid_samples": 13029
+    }
+  ]
+}
