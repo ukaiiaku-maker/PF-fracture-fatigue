@@ -1,0 +1,722 @@
+{
+  "native_runtime_contract": {
+    "source_commit": "0d7263fc2489fe47b58728d4010ed5a17ca31278",
+    "source_commit_location": "frozen local repo_final archive; not asserted to be a GitHub ref",
+    "entrypoint": "scripts/run_oneD_v2_terminal_pf_transfer.py",
+    "mode": "2d",
+    "parameter_option": "dbtt_repair_v2_sharp_v3_sharp_v3_local_02_08",
+    "registry_environment": "ONED_V2_TRANSFER_REGISTRY",
+    "selection_environment": "ONED_V2_TRANSFER_SELECTION",
+    "initial_and_minimum_tip_radius_um": 0.03,
+    "radius_evolves": true,
+    "target_extension_um": 1000,
+    "nx": 36,
+    "ny": 72,
+    "n_stagger": 2,
+    "tip_h_fine_m": 1e-06,
+    "tip_ratio": 1.2,
+    "L_pz_um": 50.0,
+    "n_bins": 80,
+    "theta_deg": 0.0,
+    "plasticity_mode": "tip_only",
+    "dU_m": 2e-07,
+    "rate_factor_to_dt_s": {
+      "0.01": 840.0,
+      "1": 8.4,
+      "100": 0.084
+    },
+    "compatibility": "Requires the positive_exp_family_v2 native DBTT derivative backend. The older corrected-search V2 named loader does not consume these rows. This catalog registration does not modify or qualify a new runtime adapter."
+  },
+  "completed_validation": {
+    "status": "NATIVE_2D_1000UM_COMPLETE",
+    "completed_cases": 81,
+    "rate_factors": [
+      0.01,
+      1.0,
+      100.0
+    ],
+    "conditions": [
+      {
+        "temperature_K": 300,
+        "rate_factor": 0.01,
+        "seed": 1003621,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 300,
+        "rate_factor": 1.0,
+        "seed": 1003621,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 300,
+        "rate_factor": 100.0,
+        "seed": 1003621,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 350,
+        "rate_factor": 0.01,
+        "seed": 1015729,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 350,
+        "rate_factor": 1.0,
+        "seed": 1015729,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 350,
+        "rate_factor": 100.0,
+        "seed": 1015729,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 400,
+        "rate_factor": 0.01,
+        "seed": 1016738,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 400,
+        "rate_factor": 1.0,
+        "seed": 1016738,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 400,
+        "rate_factor": 100.0,
+        "seed": 1016738,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 450,
+        "rate_factor": 0.01,
+        "seed": 1017747,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 450,
+        "rate_factor": 1.0,
+        "seed": 1017747,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 450,
+        "rate_factor": 100.0,
+        "seed": 1017747,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 500,
+        "rate_factor": 0.01,
+        "seed": 1018756,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 500,
+        "rate_factor": 1.0,
+        "seed": 1018756,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 500,
+        "rate_factor": 100.0,
+        "seed": 1018756,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 550,
+        "rate_factor": 0.01,
+        "seed": 1019765,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 550,
+        "rate_factor": 1.0,
+        "seed": 1019765,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 550,
+        "rate_factor": 100.0,
+        "seed": 1019765,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 600,
+        "rate_factor": 0.01,
+        "seed": 1004630,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 600,
+        "rate_factor": 1.0,
+        "seed": 1004630,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 600,
+        "rate_factor": 100.0,
+        "seed": 1004630,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 650,
+        "rate_factor": 0.01,
+        "seed": 1020774,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 650,
+        "rate_factor": 1.0,
+        "seed": 1020774,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 650,
+        "rate_factor": 100.0,
+        "seed": 1020774,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 660,
+        "rate_factor": 0.01,
+        "seed": 1023801,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 660,
+        "rate_factor": 1.0,
+        "seed": 1023801,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 665,
+        "rate_factor": 100.0,
+        "seed": 1024810,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 700,
+        "rate_factor": 0.01,
+        "seed": 1021783,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 700,
+        "rate_factor": 1.0,
+        "seed": 1021783,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 700,
+        "rate_factor": 100.0,
+        "seed": 1021783,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 735,
+        "rate_factor": 0.01,
+        "seed": 1025819,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 735,
+        "rate_factor": 1.0,
+        "seed": 1025819,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 740,
+        "rate_factor": 100.0,
+        "seed": 1026828,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 750,
+        "rate_factor": 0.01,
+        "seed": 1022792,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 750,
+        "rate_factor": 1.0,
+        "seed": 1022792,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 750,
+        "rate_factor": 100.0,
+        "seed": 1022792,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 775,
+        "rate_factor": 0.01,
+        "seed": 1027837,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 775,
+        "rate_factor": 1.0,
+        "seed": 1027837,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 780,
+        "rate_factor": 100.0,
+        "seed": 1028846,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 800,
+        "rate_factor": 0.01,
+        "seed": 1005639,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 800,
+        "rate_factor": 1.0,
+        "seed": 1005639,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 800,
+        "rate_factor": 100.0,
+        "seed": 1005639,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 810,
+        "rate_factor": 0.01,
+        "seed": 1029855,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 810,
+        "rate_factor": 1.0,
+        "seed": 1029855,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 815,
+        "rate_factor": 100.0,
+        "seed": 1030864,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 845,
+        "rate_factor": 0.01,
+        "seed": 1031873,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 845,
+        "rate_factor": 1.0,
+        "seed": 1031873,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 850,
+        "rate_factor": 100.0,
+        "seed": 1032882,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 885,
+        "rate_factor": 0.01,
+        "seed": 1033891,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 885,
+        "rate_factor": 1.0,
+        "seed": 1033891,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 890,
+        "rate_factor": 100.0,
+        "seed": 1034900,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 900,
+        "rate_factor": 0.01,
+        "seed": 1006648,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 900,
+        "rate_factor": 1.0,
+        "seed": 1006648,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 900,
+        "rate_factor": 100.0,
+        "seed": 1006648,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 950,
+        "rate_factor": 0.01,
+        "seed": 1007657,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 950,
+        "rate_factor": 1.0,
+        "seed": 1007657,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 950,
+        "rate_factor": 100.0,
+        "seed": 1007657,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 960,
+        "rate_factor": 0.01,
+        "seed": 1035909,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 960,
+        "rate_factor": 1.0,
+        "seed": 1035909,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 965,
+        "rate_factor": 100.0,
+        "seed": 1036918,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1000,
+        "rate_factor": 0.01,
+        "seed": 1008666,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1000,
+        "rate_factor": 1.0,
+        "seed": 1008666,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1000,
+        "rate_factor": 100.0,
+        "seed": 1008666,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1050,
+        "rate_factor": 0.01,
+        "seed": 1009675,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1050,
+        "rate_factor": 1.0,
+        "seed": 1009675,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1050,
+        "rate_factor": 100.0,
+        "seed": 1009675,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1100,
+        "rate_factor": 0.01,
+        "seed": 1010684,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1100,
+        "rate_factor": 1.0,
+        "seed": 1010684,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1100,
+        "rate_factor": 100.0,
+        "seed": 1010684,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1150,
+        "rate_factor": 0.01,
+        "seed": 1011693,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1150,
+        "rate_factor": 1.0,
+        "seed": 1011693,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1150,
+        "rate_factor": 100.0,
+        "seed": 1011693,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1200,
+        "rate_factor": 0.01,
+        "seed": 1012702,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1200,
+        "rate_factor": 1.0,
+        "seed": 1012702,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1200,
+        "rate_factor": 100.0,
+        "seed": 1012702,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1250,
+        "rate_factor": 0.01,
+        "seed": 1013711,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1250,
+        "rate_factor": 1.0,
+        "seed": 1013711,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1250,
+        "rate_factor": 100.0,
+        "seed": 1013711,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1300,
+        "rate_factor": 0.01,
+        "seed": 1014720,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1300,
+        "rate_factor": 1.0,
+        "seed": 1014720,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      },
+      {
+        "temperature_K": 1300,
+        "rate_factor": 100.0,
+        "seed": 1014720,
+        "kernel_family_sha256": "a15eada6a3d86a8f52e3ba6a921c5cf6c98d7f9bae082f2e09f1ad8c14307c24",
+        "kernel_configuration_fingerprint": "1447653d199f0b43cb475951092d69444c9b785f6fdf518c723792abb3b1f5e5"
+      }
+    ],
+    "matched_primary_case_count": 60,
+    "supplementary_transition_cases": 21,
+    "event_observer_closure": true,
+    "all_targets_reached": true,
+    "saved_pilot_prefixes_preserved": 27,
+    "transition_metrics": {
+      "K_first_MPa_sqrt_m": {
+        "status": "measured_by_linear_interpolation",
+        "common_K_level": 28.470981479029064,
+        "common_T50": {
+          "0.01": {
+            "T": 808.7826471689808,
+            "lo": 800,
+            "hi": 810
+          },
+          "1.0": {
+            "T": 809.9662979837035,
+            "lo": 800,
+            "hi": 810
+          },
+          "100.0": {
+            "T": 811.9396440457457,
+            "lo": 800,
+            "hi": 815
+          }
+        },
+        "common_shift_K": 3.156996876764879,
+        "shift_K_per_decade": 0.7892492191912197,
+        "shift_bracket_bounds_K": [
+          -10,
+          15
+        ],
+        "own_midpoint_shift_K": 4.793378681672834,
+        "fixed_K13_crossings": {
+          "0.01": {
+            "T": 796.0534073476356,
+            "lo": 775,
+            "hi": 800
+          },
+          "1.0": {
+            "T": 801.5317177294961,
+            "lo": 800,
+            "hi": 810
+          },
+          "100.0": {
+            "T": 803.8272080434948,
+            "lo": 800,
+            "hi": 815
+          }
+        },
+        "widths_K": {
+          "0.01": 47.549888022915866,
+          "1.0": 40.214486819585545,
+          "100.0": 33.78152338030361
+        }
+      },
+      "K25_interpolated_native_pre_event_convention": {
+        "status": "measured_by_linear_interpolation",
+        "common_K_level": 36.55056949377233,
+        "common_T50": {
+          "0.01": {
+            "T": 808.8158256439737,
+            "lo": 800,
+            "hi": 810
+          },
+          "1.0": {
+            "T": 810.0430681367422,
+            "lo": 810,
+            "hi": 845
+          },
+          "100.0": {
+            "T": 811.9150806822121,
+            "lo": 800,
+            "hi": 815
+          }
+        },
+        "common_shift_K": 3.099255038238425,
+        "shift_K_per_decade": 0.7748137595596063,
+        "shift_bracket_bounds_K": [
+          -10,
+          15
+        ],
+        "own_midpoint_shift_K": 4.7681558290682915,
+        "fixed_K13_crossings": {
+          "0.01": {
+            "T": 788.977994095585,
+            "lo": 775,
+            "hi": 800
+          },
+          "1.0": {
+            "T": 798.8585535279809,
+            "lo": 775,
+            "hi": 800
+          },
+          "100.0": {
+            "T": 802.2613460202051,
+            "lo": 800,
+            "hi": 815
+          }
+        },
+        "widths_K": {
+          "0.01": 46.20194812766897,
+          "1.0": 39.237895569508396,
+          "100.0": 32.83729309292323
+        }
+      }
+    },
+    "interpretation": "Model-native driving KJ and K at 25 um. Event-interior growth histories are not intrinsically R curves; reload-separated onsets are distinct.",
+    "limitations": [
+      "One paired seed per primary condition.",
+      "Loading-clock rate factors have not been calibrated to experimental strain rates.",
+      "Transition crossings use finite-window endpoint normalization and linear interpolation; bracket bounds limit small-shift resolution.",
+      "Exact-row fatigue and cross-backend integration are not qualified by these monotonic 2-D campaigns."
+    ]
+  }
+}
