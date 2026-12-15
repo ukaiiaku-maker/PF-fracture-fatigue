@@ -1,0 +1,101 @@
+{
+  "schema": "updated_final_dbtt_pair/1",
+  "catalog_updated": "2026-12-15",
+  "previous_registration_commit": "12204bbc08440235e27cfc7bd25cf2eb88e82049",
+  "generation": "DBTT_POSITIVE_EXP_AFFINE_FLOOR_20261208",
+  "scope": "The exact two executed final monotonic DBTT parameterizations. Updated denotes their catalog/release designation; no numerical parameters or native input files were changed.",
+  "parameterizations": [
+    {
+      "registry_alias": "DBTT_ANCHOR34_R0030",
+      "display_label": "Updated final DBTT — stronger rate sensitivity",
+      "rate_sensitivity": "stronger",
+      "candidate_id": "peierls_v4_0267",
+      "release_status": "UPDATED_FINAL_NATIVE_2D_1000UM_COMPLETE",
+      "completed_cases": 60,
+      "campaign": "campaign_anchor34_native_20261207",
+      "target_extension_um": 1000,
+      "rate_factors": [
+        0.01,
+        1,
+        100
+      ],
+      "initial_minimum_kinetic_tip_radius_um": 0.03,
+      "barrier_version": "positive_exp_family_v2",
+      "floor_law": "independent_affine",
+      "stress_law": "logistic",
+      "row_sha256": "c039b269f6d0f65f6cdebb8fb85295e678698f18eec01e222ed53f1df811690a",
+      "registry_sha256": "4a0c37c739cc930d956880d2ee7f74a09c401ad8fd732bb6856977964ee35bbc",
+      "selection_sha256": "bb16c9a60dbcdaf0616cb41463f19043eaa94a4559de479481ac148deccf6083",
+      "interpolated_common_level_shift_K": 142.634843799882,
+      "shift_bracket_bounds_K": [
+        100,
+        200
+      ]
+    },
+    {
+      "registry_alias": "DBTT_SHARP_R0030",
+      "display_label": "Updated final DBTT — weak rate sensitivity",
+      "rate_sensitivity": "weak",
+      "candidate_id": "sharp_v3_local_02_08",
+      "release_status": "UPDATED_FINAL_NATIVE_2D_1000UM_COMPLETE",
+      "completed_cases": 81,
+      "campaign": "campaign_sharp_native_1000um_20261207",
+      "target_extension_um": 1000,
+      "rate_factors": [
+        0.01,
+        1,
+        100
+      ],
+      "initial_minimum_kinetic_tip_radius_um": 0.03,
+      "barrier_version": "positive_exp_family_v2",
+      "floor_law": "independent_affine",
+      "stress_law": "logistic",
+      "row_sha256": "c2fb578314d67f689c1eda9230ff9e8924f76db490a98ad5d294429a51610b22",
+      "registry_sha256": "0e2a192f0ae23c0635546fcf0dd92f18b9e861c286428d72e6020104478076e2",
+      "selection_sha256": "e8508b60af7f87a85826b70f2fb678d5a8dfe48e222d7df4a18858065035de59",
+      "interpolated_common_level_shift_K": 3.156996876764879,
+      "shift_bracket_bounds_K": [
+        -10,
+        15
+      ]
+    }
+  ],
+  "native_reference": {
+    "path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/native_reference/positive_exp_barriers.py",
+    "sha256": "697540873d3df66770ac403df69ae0bfe74ae2f02fc5f09145d4601258059ba0",
+    "source_commit": "0d7263fc2489fe47b58728d4010ed5a17ca31278",
+    "scope": "Exact native emission/Peierls/Taylor constitutive evaluator, copied unchanged; reference location does not register a new runtime backend."
+  },
+  "compatibility": {
+    "plasticity_barrier_version": "positive_exp_family_v2",
+    "floor_law": "independent_affine",
+    "stress_law": "logistic",
+    "tail_power": 0,
+    "cleavage": "Original ExpFloorBarrier fractional floor and clipping remain active for opening.",
+    "legacy_emit_floor_frac": "Retained historical field; not the active floor of the new plasticity surfaces.",
+    "entropy": "floor_entropy_kB has native minus sign: floor_gT_eV_per_K=-kB*floor_entropy_kB. Do not apply a second entropy prefactor.",
+    "temperature_domain_K": [
+      275,
+      1325
+    ],
+    "loading_factors": "Native loading-clock multipliers, not calibrated macroscopic strain rates.",
+    "runtime": "Use original native option_key and byte-identical registry/selection with the recorded native2D runtime contract."
+  },
+  "new_simulations_run": 0,
+  "checks": [
+    {
+      "alias": "DBTT_ANCHOR34_R0030",
+      "native_registry_selection_byte_identical": true,
+      "full_precision_row_identical": true,
+      "native_completed_cases": 60,
+      "constitutive_grid_samples": 13029
+    },
+    {
+      "alias": "DBTT_SHARP_R0030",
+      "native_registry_selection_byte_identical": true,
+      "full_precision_row_identical": true,
+      "native_completed_cases": 81,
+      "constitutive_grid_samples": 13029
+    }
+  ]
+}

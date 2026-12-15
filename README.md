@@ -184,3 +184,7 @@ Validated for v10.0.1:
 Long-growth R-curves, mature branch-state convergence, crack-quantum
 convergence, manifest-coupled full-field plasticity, and publication fatigue
 calculations remain future gates.
+
+## Updated final DBTT parameterizations
+
+The completed stronger-rate-sensitivity Anchor 34 and weak-rate-sensitivity sharp reference are indexed in [the updated EXP-floor pair guide](UPDATED_DBTT_EXP_FLOOR_PARAMETERIZATIONS.md). Their independent affine plasticity floors and logistic stress scale require `positive_exp_family_v2`; cleavage retains the original EXP-floor law. Exact inputs and completed 1,000 µm 2D validation accompany both records.

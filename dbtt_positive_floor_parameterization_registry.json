@@ -8,7 +8,7 @@
   "entries": [
     {
       "registry_alias": "DBTT_ANCHOR34_R0030",
-      "display_name": "Anchor 34",
+      "display_name": "Updated final DBTT — stronger rate sensitivity",
       "candidate_id": "peierls_v4_0267",
       "option_key": "dbtt_repair_v2_anchor34_control_r0030",
       "generation": "DBTT_POSITIVE_EXP_AFFINE_FLOOR_20261208",
@@ -97,11 +97,15 @@
       "registry_sha256": "4a0c37c739cc930d956880d2ee7f74a09c401ad8fd732bb6856977964ee35bbc",
       "selection_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/anchor34/selection.json",
       "selection_sha256": "bb16c9a60dbcdaf0616cb41463f19043eaa94a4559de479481ac148deccf6083",
-      "validation_and_runtime_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/anchor34/validation_and_runtime.json"
+      "validation_and_runtime_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/anchor34/validation_and_runtime.json",
+      "updated_final_status": "UPDATED_FINAL_NATIVE_2D_1000UM_COMPLETE",
+      "rate_sensitivity": "stronger",
+      "updated_floor_convention": "EXP floor with independent affine plasticity floors; positive_exp_family_v2; logistic stress scale; unchanged fractional-floor cleavage",
+      "updated_status_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/UPDATED_STATUS.json"
     },
     {
       "registry_alias": "DBTT_SHARP_R0030",
-      "display_name": "Sharp reference",
+      "display_name": "Updated final DBTT — weak rate sensitivity",
       "candidate_id": "sharp_v3_local_02_08",
       "option_key": "dbtt_repair_v2_sharp_v3_sharp_v3_local_02_08",
       "generation": "DBTT_POSITIVE_EXP_AFFINE_FLOOR_20261208",
@@ -188,8 +192,18 @@
       "registry_sha256": "0e2a192f0ae23c0635546fcf0dd92f18b9e861c286428d72e6020104478076e2",
       "selection_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/sharp_reference/selection.json",
       "selection_sha256": "e8508b60af7f87a85826b70f2fb678d5a8dfe48e222d7df4a18858065035de59",
-      "validation_and_runtime_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/sharp_reference/validation_and_runtime.json"
+      "validation_and_runtime_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/sharp_reference/validation_and_runtime.json",
+      "updated_final_status": "UPDATED_FINAL_NATIVE_2D_1000UM_COMPLETE",
+      "rate_sensitivity": "weak",
+      "updated_floor_convention": "EXP floor with independent affine plasticity floors; positive_exp_family_v2; logistic stress scale; unchanged fractional-floor cleavage",
+      "updated_status_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/UPDATED_STATUS.json"
     }
   ],
-  "policy": "Additive records for the exact executed positive-floor DBTT rows; existing parameterizations and all runtime/default selections remain unchanged."
+  "policy": "Additive records for the exact executed positive-floor DBTT rows; existing parameterizations and all runtime/default selections remain unchanged.",
+  "last_catalog_review": "2026-12-15",
+  "current_final_dbtt_pair": {
+    "stronger_rate_sensitivity": "DBTT_ANCHOR34_R0030",
+    "weak_rate_sensitivity": "DBTT_SHARP_R0030"
+  },
+  "updated_status_path": "arrhenius_fracture/data/materials/dbtt_positive_floor_20261208/UPDATED_STATUS.json"
 }

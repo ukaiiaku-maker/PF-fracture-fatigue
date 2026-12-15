@@ -1,5 +1,7 @@
 # Positive-floor DBTT parameterizations
 
+> **Updated final DBTT pair.** `DBTT_ANCHOR34_R0030` is the stronger-rate-sensitivity result; `DBTT_SHARP_R0030` is the weak-rate-sensitivity result. Both completed the full native 1,000 µm 2D campaigns. See [the updated pair guide](../../../../UPDATED_DBTT_EXP_FLOOR_PARAMETERIZATIONS.md) and [machine-readable release metadata](UPDATED_STATUS.json). The executed parameter values, CSV bytes and selection bytes are preserved.
+
 These are the two exact parameterizations used in the completed native 2-D comparison. Full-precision CSV strings are preserved; the individual registry and selection files are byte-identical to the executed inputs. Catalog aliases identify these records; native launches continue to use the original `option_key` values.
 
 | Catalog alias | Candidate | Native completion | Qualitative response |
@@ -42,3 +44,7 @@ For emission, `Gref=emit_G00_eV`, `gT=emit_gT_eV_per_K` and `nu0=1e11 /s`. For P
 These files register the executed parameterizations; they do not change a runtime backend. Native execution requires the `positive_exp_family_v2` derivative implementation used by frozen local commit `0d7263fc2489fe47b58728d4010ed5a17ca31278`, with the source-file hashes in `PROVENANCE.json`. That local commit is not asserted to be an available GitHub ref. The earlier corrected-search `v2_named_parameterizations` loader does not consume this later barrier schema.
 
 In that qualified native backend, supply the selected `registry.csv` and `selection.json` through `ONED_V2_TRANSFER_REGISTRY` and `ONED_V2_TRANSFER_SELECTION`, pass the same registry through `--parameter-registry`, and use the original `option_key` with `scripts/run_oneD_v2_terminal_pf_transfer.py --mode 2d`. Keep the native mechanics, operator selection and launch contract recorded in `validation_and_runtime.json`. These data records do not qualify new fatigue or FEM/CZM adapters.
+
+## Explicit EXP-floor compatibility
+
+These updated records use independent affine floors for emission, Peierls and Taylor, rather than reconstructing their floors from the historical fractional fields. Cleavage keeps the existing fractional EXP-floor law. The [exact native plasticity evaluator](native_reference/positive_exp_barriers.py) is bundled for constitutive/analytical use; runtime requirements are in each `validation_and_runtime.json`.
